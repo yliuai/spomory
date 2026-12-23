@@ -2,6 +2,8 @@
 
 # Spomory
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yliuai-spomory-9e370cbf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yliuai-spomory-9e370cbf)
+
 **English | [中文](README.zh-CN.md)**
 
 Spomory gives AI clients a memory that persists across sessions — and is

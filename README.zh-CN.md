@@ -1,5 +1,7 @@
 # Spomory
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yliuai-spomory-9e370cbf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yliuai-spomory-9e370cbf)
+
 **[English](README.md) | 中文**
 
 Spomory 让 AI 客户端拥有一份跨会话保留、并且彼此共享的记忆。跟其中一个
